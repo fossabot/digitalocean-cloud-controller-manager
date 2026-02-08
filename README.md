@@ -1,4 +1,6 @@
 # Kubernetes Cloud Controller Manager for DigitalOcean
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdigitalocean-cloud-controller-manager.svg?type=shield)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdigitalocean-cloud-controller-manager?ref=badge_shield)
+
 
 `digitalocean-cloud-controller-manager` is the Kubernetes cloud controller manager implementation for DigitalOcean. Read more about cloud controller managers [here](https://kubernetes.io/docs/tasks/administer-cluster/running-cloud-controller/). Running `digitalocean-cloud-controller-manager` allows you to leverage many of the cloud provider features offered by DigitalOcean on your Kubernetes clusters.
 
@@ -241,3 +243,7 @@ This will compile a binary containing the new version bundled in a docker image 
 ## Contributing
 
 At DigitalOcean we value and love our community! If you have any issues or would like to contribute, feel free to open an issue/PR and cc any of the maintainers below.
+
+
+## License
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2Falialobidm%2Fdigitalocean-cloud-controller-manager.svg?type=large)](https://app.fossa.com/projects/git%2Bgithub.com%2Falialobidm%2Fdigitalocean-cloud-controller-manager?ref=badge_large)
